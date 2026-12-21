@@ -155,10 +155,8 @@ Open the local URL displayed in the terminal (e.g., `http://127.0.0.1:5000`) in 
 
 In Burp Suite, go to **Proxy** → **Intercept** → turn **Intercept on**. Reload the app to inspect requests and click **Forward** to pass them through. Turn **Intercept off** and set FoxyProxy to **Disable** when finished so normal browsing is not blocked.
 
-*(Note: If your app itself runs on port `8080`, change Burp's listener port to `8081` in **Proxy listeners** and update the port in FoxyProxy to `8081` as well.)*
+*(Note: If app itself runs on port `8080`, change Burp's listener port to `8081` in **Proxy listeners** and update the port in FoxyProxy to `8081` as well.)*
 
 ## Important Notes
 
-* **Protect Your Secrets:** Never commit or share your `.env` file—it contains your private API keys. Always ensure `.env` and `venv/` are listed in `.gitignore`.
-
-* **Troubleshooting:** If you encounter a `ModuleNotFoundError`, verify your virtual environment is active (`source venv/bin/activate`) and install the missing package with `pip install <package-name>`.
+* **Troubleshooting:** If encounter a `ModuleNotFoundError`, verify your virtual environment is active (`source venv/bin/activate`) and install the missing package with `pip install <package-name>`.
